@@ -1,0 +1,34 @@
+.name_box{
+    background-color: rgb(69, 69, 69);
+}
+.nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+}
+.nav li:hover{
+    background-color: black;
+    padding: 15px 5px;
+}
+.first_sect{
+    height: 60vh;
+    background-color: rgb(145, 211, 47);
+    letter-spacing: 10px;
+    color: rgba(255,255,255,0.2);
+}
+.first-text h1{
+    font-size: 60px;
+}
+.box h1{
+    border: 1px solid;
+    /* width: 80%; */
+    height: 300px;
+    background-color: rgb(198, 201, 201);
+    color: rgba(255,255,255,0.3);
+}
+.small{
+    justify-content: space-between;
+}
+i{
+    font-size: 22px;
+}
